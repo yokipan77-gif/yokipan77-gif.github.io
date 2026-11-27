@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yoki — Homepage</title>
+  <meta name="description" content="yoki — Fudan University, Shanghai. Local-first CLI tools, AI workflows, and desktop companions." />
+  <link rel="icon" href="https://github.com/yokipan77-gif.png?size=64" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">yoki<span class="dot">.</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects" data-i18n="nav.projects">项目</a>
+        <a href="#focus" data-i18n="nav.focus">方向</a>
+        <a href="https://github.com/yokipan77-gif" target="_blank" rel="noopener">GitHub</a>
+        <button id="lang-toggle" class="icon-btn" type="button" aria-label="Switch language">EN</button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Overview -->
+    <section class="overview" aria-labelledby="profile-name">
+      <div class="avatar-wrap">
+        <img
+          class="avatar"
+          src="https://github.com/yokipan77-gif.png?size=240"
+          alt="yoki avatar"
+          width="148"
+          height="148"
+        />
+      </div>
+      <div class="bio-col">
+        <div class="eyebrow" data-i18n="hero.affiliation">复旦大学 · 上海</div>
+        <h1 id="profile-name">yoki</h1>
+        <p class="bio" data-i18n="hero.bio">
+          复旦大学在读。关注本地优先的 AI 工作流、克制简洁的命令行工具与桌面陪伴应用；偏爱边界清晰、可离线验证、没有多余依赖的小型工程。
+        </p>
+        <div class="links">
+          <a href="mailto:yokipan77@gmail.com">yokipan77@gmail.com</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/yokipan77-gif" target="_blank" rel="noopener">GitHub</a>
+          <span class="sep">/</span>
+          <a href="#projects" data-i18n="hero.viewProjects">开源项目</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading" data-i18n="sections.projects">开源项目</h2>
+        <span class="section-meta" data-i18n="sections.projectsMeta">Selected Repositories</span>
+      </div>
+      <div id="project-list" class="project-list"></div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Focus / Interests -->
+    <section id="focus" class="section" aria-labelledby="focus-heading">
+      <div class="section-head">
+        <h2 id="focus-heading" data-i18n="sections.focus">关注方向</h2>
+        <span class="section-meta" data-i18n="sections.focusMeta">Engineering &amp; Interests</span>
+      </div>
+      <ul id="focus-list" class="focus-list"></ul>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>
+      <span>© 2026 yoki</span>
+      <span class="sep">·</span>
+      <a href="https://github.com/yokipan77-gif/yokipan77-gif.github.io" target="_blank" rel="noopener" data-i18n="footer.source">站点源码</a>
+    </p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
